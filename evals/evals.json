@@ -1,0 +1,23 @@
+{
+  "skill_name": "action-sprite-atlas",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Use this reference image to generate an 8-frame horizontal sprite atlas of the character swinging a wooden sword. Each cell should be 192x208.",
+      "expected_output": "A prepared run prompt and final atlas workflow for an 8x1 action spritesheet grounded by the reference image.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Create a 5-frame 192x208-per-frame action strip from my character reference. The action is jumping, reaching the top, then landing.",
+      "expected_output": "A 5x1 atlas workflow with frame planning, identity preservation, and hatch-pet-style sprite constraints.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Turn this uploaded mascot picture into a 6 frame waving animation spritesheet.",
+      "expected_output": "A 6x1 atlas workflow that requests/uses the uploaded reference, forbids wave marks and guide artifacts, and validates the final atlas size.",
+      "files": []
+    }
+  ]
+}
